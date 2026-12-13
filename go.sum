@@ -1,5 +1,5 @@
-connectrpc.com/connect/v2 v2.0.2 h1:PoPDmOlhc46elsuCdKCKTxjNBb3HJlKF+s/sP2oucPw=
-connectrpc.com/connect/v2 v2.0.2/go.mod h1:N32OLrstcPUzkykFynnefFro3+xzSdOrZlK2jHmS/xo=
+connectrpc.com/connect/v2 v2.2.0 h1:XAVqW0onPSDdaktOmetX57dihVhpBE6VEtzPgoDgUfw=
+connectrpc.com/connect/v2 v2.2.0/go.mod h1:fdsnNGYs0GgxGFVU/kqQARYcIlfcsJfffEkTFr/LHNg=
 github.com/btcsuite/btcd/address/v2 v2.0.1 h1:JUZpR5mFTkkOH0qYlp9Z9WEIFTVqvuLv1MrzW0JvDzo=
 github.com/btcsuite/btcd/address/v2 v2.0.1/go.mod h1:gTEw79h3lHtpojc7eZCKJRPLYs7HFmVsF6rKMzNVD+g=
 github.com/btcsuite/btcd/btcec/v2 v2.5.1 h1:zDnj4h0PTlFz69xIhoGGXYkkkYxPgTv/AfjBxQQLlnE=

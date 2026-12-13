@@ -3,7 +3,7 @@ module github.com/barebitcoin/btc-buf
 go 1.27.4
 
 require (
-	connectrpc.com/connect/v2 v2.0.2
+	connectrpc.com/connect/v2 v2.2.0
 	github.com/btcsuite/btcd/address/v2 v2.0.1
 	github.com/btcsuite/btcd/btcutil/v2 v2.0.2
 	github.com/btcsuite/btcd/chaincfg/v2 v2.0.0
